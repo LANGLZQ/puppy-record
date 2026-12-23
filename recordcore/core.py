@@ -276,6 +276,10 @@ _FONT_CANDIDATES = [
     "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
     "C:/Windows/Fonts/msyh.ttc", "C:/Windows/Fonts/arial.ttf",
     "/System/Library/Fonts/PingFang.ttc", "/Library/Fonts/Arial.ttf",
+    "/System/Library/Fonts/Helvetica.ttc", "/System/Library/Fonts/SFNS.ttf",
+    "/System/Library/Fonts/STHeiti Medium.ttc",
+    "/System/Library/Fonts/Supplemental/Arial Unicode.ttf",
+    "/System/Library/Fonts/Supplemental/Arial.ttf",
 ]
 def find_font(text="", explicit=""):
     """找 drawtext 字体；找不到返回 None（调用方诚实降级跳过文本并提示）。"""
