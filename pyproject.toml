@@ -1,0 +1,6 @@
+[project]
+name = "puppy-record"
+version = "1.2.0"
+description = "场景/来源录屏：系统 ffmpeg 真录制/截图/RTMP 推流（无广告）"
+requires-python = ">=3.9"
+dependencies = []
